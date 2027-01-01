@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2027 — Varun Aggarwal</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel (Regal Display), Great Vibes (Signature), Plus Jakarta Sans (Clean UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Cinzel', 'serif'],
+                        editorial: ['"Cormorant Garamond"', 'serif'],
+                        signature: ['"Great Vibes"', 'cursive'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: {
+                            950: '#04050d',
+                            900: '#060814',
+                            800: '#0c1126',
+                            700: '#0f1633',
+                        },
+                        champagne: {
+                            100: '#fdf6e2',
+                            200: '#f7e1a0',
+                            300: '#ecc96e',
+                            400: '#d4af37',
+                            500: '#b89122',
+                        },
+                        rosegold: {
+                            200: '#f4d5d8',
+                            300: '#e8b4b8',
+                            400: '#d68c93',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Deep Obsidian & Midnight Navy Canvas */
+        body {
+            background: radial-gradient(ellipse at 50% 0%, #151c3d 0%, #0b1026 42%, #060814 78%, #04050d 100%);
+            color: #f8fafc;
+            overflow-x: hidden;
+            min-height: 100vh;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Subtle Ambient Bokeh Orbs */
+        .bokeh-layer {
+            position: fixed;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .bokeh-orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(95px);
+            opacity: 0.42;
+            will-change: transform;
+        }
+
+        .bokeh-indigo {
+            width: 55vw;
+            height: 55vw;
+            max-width: 680px;
+            max-height: 680px;
+            background: radial-gradient(circle, rgba(79, 70, 229, 0.38) 0%, rgba(49, 46, 129, 0.08) 65%, transparent 100%);
+            top: -15%;
+            left: -10%;
+            animation: drift-1 22s ease-in-out infinite alternate;
+        }
+
+        .bokeh-gold {
+            width: 48vw;
+            height: 48vw;
+            max-width: 560px;
+            max-height: 560px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.24) 0%, rgba(247, 225, 160, 0.05) 60%, transparent 100%);
+            bottom: -12%;
+            right: -8%;
+            animation: drift-2 26s ease-in-out infinite alternate;
+        }
+
+        .bokeh-rose {
+            width: 38vw;
+            height: 38vw;
+            max-width: 460px;
+            max-height: 460px;
+            background: radial-gradient(circle, rgba(232, 180, 184, 0.16) 0%, rgba(124, 58, 237, 0.06) 60%, transparent 100%);
+            top: 38%;
+            left: 52%;
+            transform: translate(-50%, -50%);
+            animation: drift-3 19s ease-in-out infinite alternate;
+        }
+
+        @keyframes drift-1 {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(8%, 10%) scale(1.12); }
+        }
+
+        @keyframes drift-2 {
+            0% { transform: translate(0, 0) scale(1.05); }
+            100% { transform: translate(-10%, -8%) scale(0.95); }
+        }
+
+        @keyframes drift-3 {
+            0% { transform: translate(-50%, -50%) scale(0.92); opacity: 0.28; }
+            100% { transform: translate(-42%, -58%) scale(1.1); opacity: 0.45; }
+        }
+
+        /* Fine Twinkling Starfield */
+        .stars-layer {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 1;
+            background-image:
+                radial-gradient(1.2px 1.2px at 14% 18%, rgba(247, 225, 160, 0.85), transparent),
+                radial-gradient(1px 1px at 32% 42%, rgba(255, 255, 255, 0.7), transparent),
+                radial-gradient(1.5px 1.5px at 56% 12%, rgba(247, 225, 160, 0.75), transparent),
+                radial-gradient(1px 1px at 78% 28%, rgba(232, 180, 184, 0.8), transparent),
+                radial-gradient(1.2px 1.2px at 88% 64%, rgba(255, 255, 255, 0.65), transparent),
+                radial-gradient(1px 1px at 22% 76%, rgba(247, 225, 160, 0.6), transparent),
+                radial-gradient(1.4px 1.4px at 64% 84%, rgba(255, 255, 255, 0.75), transparent),
+                radial-gradient(1px 1px at 44% 62%, rgba(247, 225, 160, 0.55), transparent);
+            background-size: 380px 380px;
+            opacity: 0.55;
+            animation: star-twinkle 7s ease-in-out infinite alternate;
+        }
+
+        @keyframes star-twinkle {
+            0% { opacity: 0.32; }
+            50% { opacity: 0.62; }
+            100% { opacity: 0.42; }
+        }
+
+        /* Luminous Gold Gradient Text */
+        .luminous-gold {
+            background: linear-gradient(
+                110deg,
+                #d4af37 0%,
+                #f7e1a0 22%,
+                #fff8e1 38%,
+                #e8b4b8 54%,
+                #f7e1a0 72%,
+                #d4af37 100%
+            );
+            background-size: 240% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer-text 6s linear infinite;
+        }
+
+        @keyframes shimmer-text {
+            to { background-position: 240% center; }
+        }
+
+        /* Signature Gold Gradient */
+        .signature-gold {
+            background: linear-gradient(
+                90deg,
+                #d4af37 0%,
+                #f7e1a0 35%,
+                #fff4d2 50%,
+                #e8b4b8 75%,
+                #d4af37 100%
+            );
+            background-size: 220% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer-text 7s linear infinite;
+        }
+
+        /* Luxury Animated Border Trigger Button */
+        .luxury-btn-wrapper {
+            position: relative;
+            display: inline-flex;
+            padding: 1.5px;
+            border-radius: 9999px;
+            background: linear-gradient(
+                120deg,
+                rgba(212, 175, 55, 0.35),
+                rgba(247, 225, 160, 0.95),
+                rgba(232, 180, 184, 0.8),
+                rgba(212, 175, 55, 0.95),
+                rgba(247, 225, 160, 0.35)
+            );
+            background-size: 300% 300%;
+            animation: border-flow 4.5s ease infinite;
+            box-shadow:
+                0 0 28px rgba(212, 175, 55, 0.24),
+                0 12px 35px -8px rgba(0, 0, 0, 0.75);
+            transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease;
+        }
+
+        .luxury-btn-wrapper:hover {
+            transform: translateY(-3px) scale(1.025);
+            box-shadow:
+                0 0 42px rgba(247, 225, 160, 0.42),
+                0 0 80px rgba(212, 175, 55, 0.18),
+                0 18px 40px -10px rgba(0, 0, 0, 0.8);
+        }
+
+        .luxury-btn-wrapper:active {
+            transform: translateY(0px) scale(0.96);
+        }
+
+        @keyframes border-flow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .luxury-btn-inner {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(160deg, rgba(16, 22, 48, 0.94) 0%, rgba(6, 9, 22, 0.98) 100%);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-radius: 9999px;
+            box-shadow: inset 0 1px 1px rgba(247, 225, 160, 0.35), inset 0 -10px 25px rgba(212, 175, 55, 0.12);
+        }
+
+        /* Delicate Light-Sweep Sheen across Button */
+        .luxury-btn-inner::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -120%;
+            width: 55%;
+            height: 100%;
+            background: linear-gradient(
+                105deg,
+                transparent 0%,
+                rgba(247, 225, 160, 0.18) 45%,
+                rgba(255, 255, 255, 0.38) 50%,
+                rgba(247, 225, 160, 0.18) 55%,
+                transparent 100%
+            );
+            transform: skewX(-20deg);
+            animation: light-sweep 4.8s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes light-sweep {
+            0% { left: -120%; }
+            28%, 100% { left: 220%; }
+        }
+
+        /* Expanding Ripple Ring Micro-Interaction */
+        .ripple-ring {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100%;
+            height: 100%;
+            border-radius: 9999px;
+            border: 1.5px solid rgba(247, 225, 160, 0.8);
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 0.85;
+            pointer-events: none;
+            animation: ripple-expand 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes ripple-expand {
+            to {
+                transform: translate(-50%, -50%) scale(1.42, 1.9);
+                opacity: 0;
+            }
+        }
+
+        /* Elevated Frosted Glassmorphism Card */
+        .luxury-card {
+            background: linear-gradient(
+                145deg,
+                rgba(19, 26, 56, 0.58) 0%,
+                rgba(9, 12, 28, 0.74) 100%
+            );
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+            border: 1px solid rgba(247, 225, 160, 0.24);
+            box-shadow:
+                0 30px 60px -15px rgba(0, 0, 0, 0.75),
+                0 0 50px rgba(212, 175, 55, 0.08),
+                inset 0 1px 0 rgba(255, 255, 255, 0.12);
+        }
+
+        .card-hidden {
+            display: none;
+            opacity: 0;
+            transform: translateY(32px) scale(0.95);
+        }
+
+        .card-visible {
+            display: block;
+            animation: card-spring-reveal 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes card-spring-reveal {
+            0% {
+                opacity: 0;
+                transform: translateY(38px) scale(0.93);
+                filter: blur(6px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+                filter: blur(0);
+            }
+        }
+
+        /* Ornate Thin Gold Divider */
+        .gold-divider {
+            height: 1px;
+            background: linear-gradient(
+                to right,
+                transparent 0%,
+                rgba(212, 175, 55, 0.25) 20%,
+                rgba(247, 225, 160, 0.8) 50%,
+                rgba(212, 175, 55, 0.25) 80%,
+                transparent 100%
+            );
+        }
+
+        /* Wish Cross-Fade & Slide Transition */
+        .wish-stage {
+            transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1), transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .wish-out {
+            opacity: 0;
+            transform: translateY(-8px);
+        }
+
+        .wish-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Counter Pop */
+        @keyframes counter-pop {
+            0% { transform: scale(1); }
+            45% { transform: scale(1.42); color: #fff8e1; }
+            100% { transform: scale(1); }
+        }
+
+        .animate-pop {
+            animation: counter-pop 0.38s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+    </style>
+</head>
+<body class="relative flex flex-col items-center justify-between min-h-screen px-5 py-10 sm:py-14 selection:bg-champagne-400/30 selection:text-champagne-100">
+
+    <!-- Atmospheric Bokeh Orbs -->
+    <div class="bokeh-layer" aria-hidden="true">
+        <div class="bokeh-orb bokeh-indigo"></div>
+        <div class="bokeh-orb bokeh-gold"></div>
+        <div class="bokeh-orb bokeh-rose"></div>
+    </div>
+
+    <!-- Fine Twinkling Starfield -->
+    <div class="stars-layer" aria-hidden="true"></div>
+
+    <!-- Fullscreen Fireworks & Metallic Confetti Canvas -->
+    <canvas id="celebrationCanvas" class="fixed inset-0 w-full h-full pointer-events-none z-10"></canvas>
+
+    <!-- Main Centered Experience -->
+    <main class="relative z-20 flex-1 flex flex-col items-center justify-center w-full max-w-2xl mx-auto text-center">
+
+        <!-- Refined Top Eyebrow Pill -->
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 mb-8 rounded-full bg-white/[0.04] border border-champagne-200/20 backdrop-blur-md shadow-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-champagne-200 shadow-[0_0_8px_#f7e1a0] animate-pulse"></span>
+            <span class="font-sans text-[11px] sm:text-xs font-medium tracking-[0.26em] uppercase text-champagne-200/90">
+                A New Dawn &bull; 2027
+            </span>
+        </div>
+
+        <!-- Initial Hero Heading (Before Card Reveal) -->
+        <header id="heroHeader" class="mb-11 transition-all duration-500">
+            <h1 class="font-display font-semibold tracking-wider text-4xl sm:text-5xl md:text-6xl leading-tight text-white mb-4 drop-shadow-sm">
+                Welcome
+                <span class="block mt-1 luminous-gold font-bold tracking-[0.14em] text-5xl sm:text-6xl md:text-7xl">
+                    2027
+                </span>
+            </h1>
+            <p class="font-sans font-light text-slate-300/90 text-sm sm:text-base max-w-md mx-auto leading-relaxed tracking-wide">
+                Step into a luminous new chapter. Tap below to ignite the sky and unveil your New Year wish.
+            </p>
+        </header>
+
+        <!-- Elevated Frosted Glass Greeting Card (Revealed on Click) -->
+        <section id="greetingCard" class="luxury-card card-hidden w-full rounded-[2rem] p-7 sm:p-11 mb-10 relative overflow-hidden">
+            <!-- Ornate Minimal Corner Hairlines -->
+            <div class="absolute top-4 left-4 w-7 h-7 border-t border-l border-champagne-200/45 rounded-tl-xl pointer-events-none"></div>
+            <div class="absolute top-4 right-4 w-7 h-7 border-t border-r border-champagne-200/45 rounded-tr-xl pointer-events-none"></div>
+            <div class="absolute bottom-4 left-4 w-7 h-7 border-b border-l border-champagne-200/45 rounded-bl-xl pointer-events-none"></div>
+            <div class="absolute bottom-4 right-4 w-7 h-7 border-b border-r border-champagne-200/45 rounded-br-xl pointer-events-none"></div>
+
+            <!-- Star Emblem -->
+            <div class="flex justify-center mb-5">
+                <div class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-champagne-200/[0.08] border border-champagne-200/25 shadow-[0_0_24px_rgba(247,225,160,0.12)]">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-champagne-200" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 1.5L14.3 8.2L21 10.5L14.3 12.8L12 19.5L9.7 12.8L3 10.5L9.7 8.2L12 1.5Z"/>
+                        <path d="M19.5 16L20.3 18.2L22.5 19L20.3 19.8L19.5 22L18.7 19.8L16.5 19L18.7 18.2L19.5 16Z" opacity="0.7"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Card Headline -->
+            <h2 class="font-display font-bold text-3xl sm:text-4xl md:text-[2.75rem] leading-tight tracking-wide luminous-gold mb-2">
+                Happy New Year 2027
+            </h2>
+            <p class="font-sans text-[11px] sm:text-xs font-medium uppercase tracking-[0.3em] text-rosegold-200/80 mb-7">
+                Wishing You Radiance &amp; Grace
+            </p>
+
+            <!-- Thin Gold Divider -->
+            <div class="gold-divider w-3/4 mx-auto mb-7"></div>
+
+            <!-- Rotating Wishes Stage -->
+            <div class="min-h-[120px] sm:min-h-[112px] flex flex-col items-center justify-center px-2 sm:px-5">
+                <div id="wishStage" class="wish-stage wish-in">
+                    <span id="wishCategory" class="inline-block font-sans text-[10px] sm:text-[11px] uppercase tracking-[0.25em] text-champagne-300/90 font-semibold mb-3">
+                        Joy &amp; Wonder
+                    </span>
+                    <p id="wishText" class="font-editorial italic text-xl sm:text-2xl text-slate-100/95 leading-relaxed max-w-lg mx-auto">
+                        &ldquo;May your days be painted with laughter, your nights filled with peace, and your heart brimming with joy.&rdquo;
+                    </p>
+                </div>
+            </div>
+
+            <!-- Subtle Next Wish Control -->
+            <div class="mt-5 flex justify-center">
+                <button
+                    id="nextWishBtn"
+                    type="button"
+                    class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-[11px] font-sans font-medium tracking-[0.18em] uppercase text-champagne-200/75 hover:text-champagne-100 bg-white/[0.03] hover:bg-champagne-200/[0.1] border border-champagne-200/15 hover:border-champagne-200/35 transition-all duration-200 cursor-pointer focus:outline-none focus:ring-2 focus:ring-champagne-200/40"
+                >
+                    <span>Next Wish</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14"></path>
+                        <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Signature Block -->
+            <div class="mt-8 pt-6 border-t border-champagne-200/15 flex flex-col items-center">
+                <p class="font-signature text-4xl sm:text-5xl signature-gold tracking-wide leading-tight drop-shadow-[0_2px_12px_rgba(212,175,55,0.28)]">
+                    &mdash; From Varun Aggarwal
+                </p>
+            </div>
+        </section>
+
+        <!-- Centerpiece Interactive Trigger Button -->
+        <div class="relative inline-flex items-center justify-center">
+            <div id="rippleHost" class="relative luxury-btn-wrapper">
+                <button
+                    id="celebrateBtn"
+                    type="button"
+                    class="luxury-btn-inner inline-flex items-center justify-center gap-3 px-9 sm:px-12 py-4 sm:py-[1.15rem] cursor-pointer select-none focus:outline-none focus:ring-2 focus:ring-champagne-200/50 focus:ring-offset-2 focus:ring-offset-obsidian-900"
+                >
+                    <!-- Live Miniature Firework Canvas inside Button -->
+                    <canvas id="btnFireworkCanvas" class="absolute inset-0 w-full h-full pointer-events-none z-0"></canvas>
+
+                    <svg xmlns="http://www.w3.org/2000/svg" class="relative z-10 w-4 h-4 sm:w-5 sm:h-5 text-champagne-200 shrink-0 drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)]" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2L14.39 8.26L21 9.27L16 14.14L17.18 21.02L12 17.77L6.82 21.02L8 14.14L3 9.27L9.61 8.26L12 2Z"/>
+                    </svg>
+                    <span id="btnLabel" class="relative z-10 font-display font-semibold text-sm sm:text-base tracking-[0.12em] text-champagne-100 whitespace-nowrap drop-shadow-[0_2px_8px_rgba(4,5,13,0.95)]">
+                        Happy New Year 2027!
+                    </span>
+                </button>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Minimal Glass Celebration Counter Footer -->
+    <footer class="relative z-20 mt-12 flex flex-col items-center gap-3">
+        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/[0.035] border border-champagne-200/15 backdrop-blur-md shadow-inner">
+            <span class="font-sans text-xs font-light tracking-wider text-slate-300/80">
+                Celebrations sparked:
+            </span>
+            <span id="counterValue" class="font-display font-semibold text-sm text-champagne-200 tabular-nums inline-block min-w-[1.25rem] text-center">
+                0
+            </span>
+            <span id="resetDivider" class="hidden w-px h-3.5 bg-champagne-200/20 mx-0.5"></span>
+            <button
+                id="resetBtn"
+                type="button"
+                class="hidden items-center gap-1 text-[11px] font-sans font-medium tracking-wider uppercase text-champagne-200/70 hover:text-champagne-100 transition-colors cursor-pointer focus:outline-none"
+                title="Restart from beginning"
+            >
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                    <path d="M3 3v5h5"></path>
+                </svg>
+                <span>Restart</span>
+            </button>
+        </div>
+        <p class="font-sans text-[11px] text-slate-500/80 tracking-wide">
+            Tap anytime to ignite another burst of fireworks
+        </p>
+    </footer>
+
+    <script>
+        (function () {
+            'use strict';
+
+            // --- DOM References ---
+            const canvas = document.getElementById('celebrationCanvas');
+            const ctx = canvas.getContext('2d');
+            const btnCanvas = document.getElementById('btnFireworkCanvas');
+            const btnCtx = btnCanvas.getContext('2d');
+            const celebrateBtn = document.getElementById('celebrateBtn');
+            const rippleHost = document.getElementById('rippleHost');
+            const btnLabel = document.getElementById('btnLabel');
+            const heroHeader = document.getElementById('heroHeader');
+            const greetingCard = document.getElementById('greetingCard');
+            const wishStage = document.getElementById('wishStage');
+            const wishCategoryEl = document.getElementById('wishCategory');
+            const wishTextEl = document.getElementById('wishText');
+            const nextWishBtn = document.getElementById('nextWishBtn');
+            const counterValueEl = document.getElementById('counterValue');
+            const resetBtn = document.getElementById('resetBtn');
+            const resetDivider = document.getElementById('resetDivider');
+
+            // --- Heartfelt 2027 Wishes ---
+            const wishes = [
+                {
+                    category: 'Joy & Wonder',
+                    text: '\u201CMay your days be painted with laughter, your nights filled with peace, and your heart brimming with joy.\u201D'
+                },
+                {
+                    category: 'New Horizons',
+                    text: '\u201CHere\u2019s to twelve new chapters, bold dreams realized, and unexpected moments that take your breath away.\u201D'
+                },
+                {
+                    category: 'Prosperity & Light',
+                    text: '\u201CMay 2027 crown your hard work with abundance, your home with warmth, and your path with radiant clarity.\u201D'
+                },
+                {
+                    category: 'Love & Connection',
+                    text: '\u201CMay you be surrounded by people who lift your spirit, celebrate your wins, and turn ordinary days into memories.\u201D'
+                },
+                {
+                    category: 'Peace & Vitality',
+                    text: '\u201CWishing you vibrant health, quiet mornings of gratitude, and the courage to embrace every beautiful beginning.\u201D'
+                }
+            ];
+
+            // --- Luxury Palette for Fireworks & Confetti ---
+            const PALETTE = [
+                '#f7e1a0', // Champagne Gold
+                '#d4af37', // Antique Gold
+                '#fff8e7', // Pearl White
+                '#e8b4b8', // Soft Rose Gold
+                '#f3d5b5', // Warm Amber Glow
+                '#fde68a'  // Luminous Pale Gold
+            ];
+
+            // --- App State ---
+            let celebrationCount = 0;
+            let hasRevealed = false;
+            let currentWishIndex = 0;
+            let wishInterval = null;
+
+            // --- Responsive High-DPI Canvas ---
+            let width = window.innerWidth;
+            let height = window.innerHeight;
+            let btnWidth = 280;
+            let btnHeight = 60;
+
+            function resizeCanvas() {
+                const dpr = Math.min(window.devicePixelRatio || 1, 2);
+                width = window.innerWidth;
+                height = window.innerHeight;
+                canvas.width = width * dpr;
+                canvas.height = height * dpr;
+                canvas.style.width = `${width}px`;
+                canvas.style.height = `${height}px`;
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                // Size internal button canvas
+                const rect = celebrateBtn.getBoundingClientRect();
+                if (rect.width > 0 && rect.height > 0) {
+                    btnWidth = rect.width;
+                    btnHeight = rect.height;
+                    btnCanvas.width = btnWidth * dpr;
+                    btnCanvas.height = btnHeight * dpr;
+                    btnCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                }
+            }
+
+            window.addEventListener('resize', resizeCanvas);
+            resizeCanvas();
+
+            // --- Particle Collections ---
+            const rockets = [];
+            const sparks = [];
+            const confetti = [];
+
+            // --- Live Button Firework Particle Collections ---
+            const btnRockets = [];
+            const btnSparks = [];
+            let lastBtnLaunch = 0;
+            let nextBtnDelay = 450;
+
+            // --- Live Miniature Button Rocket & Spark ---
+            class MiniRocket {
+                constructor() {
+                    this.x = btnWidth * (0.14 + Math.random() * 0.72);
+                    this.y = btnHeight + 2;
+                    this.targetY = btnHeight * (0.22 + Math.random() * 0.36);
+                    this.vx = (Math.random() - 0.5) * 0.45;
+                    this.vy = -(Math.random() * 0.9 + 1.85);
+                    this.color = PALETTE[Math.floor(Math.random() * PALETTE.length)];
+                    this.trail = [];
+                    this.exploded = false;
+                }
+
+                update() {
+                    this.trail.push({ x: this.x, y: this.y });
+                    if (this.trail.length > 6) this.trail.shift();
+
+                    this.x += this.vx;
+                    this.y += this.vy;
+                    this.vy += 0.035;
+
+                    if (this.vy >= -0.25 || this.y <= this.targetY) {
+                        this.exploded = true;
+                        explodeMiniFirework(this.x, this.y, this.color);
+                    }
+                }
+
+                draw() {
+                    if (this.trail.length > 1) {
+                        btnCtx.beginPath();
+                        btnCtx.moveTo(this.trail[0].x, this.trail[0].y);
+                        for (let i = 1; i < this.trail.length; i++) {
+                            btnCtx.lineTo(this.trail[i].x, this.trail[i].y);
+                        }
+                        btnCtx.strokeStyle = this.color;
+                        btnCtx.lineWidth = 1.3;
+                        btnCtx.globalAlpha = 0.7;
+                        btnCtx.stroke();
+                    }
+
+                    btnCtx.beginPath();
+                    btnCtx.arc(this.x, this.y, 1.5, 0, Math.PI * 2);
+                    btnCtx.fillStyle = '#fff8e7';
+                    btnCtx.globalAlpha = 1;
+                    btnCtx.fill();
+                }
+            }
+
+            class MiniSpark {
+                constructor(x, y, vx, vy, color) {
+                    this.x = x;
+                    this.y = y;
+                    this.vx = vx;
+                    this.vy = vy;
+                    this.color = color;
+                    this.alpha = 1;
+                    this.decay = Math.random() * 0.018 + 0.016;
+                    this.size = Math.random() * 1.1 + 0.8;
+                    this.history = [];
+                }
+
+                update() {
+                    this.history.push({ x: this.x, y: this.y });
+                    if (this.history.length > 5) this.history.shift();
+
+                    this.vx *= 0.94;
+                    this.vy *= 0.94;
+                    this.vy += 0.03;
+                    this.x += this.vx;
+                    this.y += this.vy;
+                    this.alpha -= this.decay;
+                }
+
+                draw() {
+                    if (this.alpha <= 0) return;
+
+                    if (this.history.length > 1) {
+                        btnCtx.beginPath();
+                        btnCtx.moveTo(this.history[0].x, this.history[0].y);
+                        for (let i = 1; i < this.history.length; i++) {
+                            btnCtx.lineTo(this.history[i].x, this.history[i].y);
+                        }
+                        btnCtx.strokeStyle = this.color;
+                        btnCtx.lineWidth = this.size * 0.85;
+                        btnCtx.lineCap = 'round';
+                        btnCtx.globalAlpha = Math.max(0, this.alpha * 0.55);
+                        btnCtx.stroke();
+                    }
+
+                    btnCtx.beginPath();
+                    btnCtx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                    btnCtx.fillStyle = this.color;
+                    btnCtx.globalAlpha = Math.max(0, this.alpha);
+                    btnCtx.fill();
+                }
+            }
+
+            function explodeMiniFirework(x, y, baseColor) {
+                const secondaryColor = PALETTE[Math.floor(Math.random() * PALETTE.length)];
+                const count = 22;
+                for (let i = 0; i < count; i++) {
+                    const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.15;
+                    const speed = Math.random() * 1.55 + 0.85;
+                    const color = i % 3 === 0 ? secondaryColor : baseColor;
+                    btnSparks.push(new MiniSpark(x, y, Math.cos(angle) * speed, Math.sin(angle) * speed, color));
+                }
+            }
+
+            function burstButtonFireworks() {
+                for (let i = 0; i < 3; i++) {
+                    const x = btnWidth * (0.2 + i * 0.3 + (Math.random() - 0.5) * 0.08);
+                    const y = btnHeight * (0.35 + Math.random() * 0.25);
+                    const color = PALETTE[Math.floor(Math.random() * PALETTE.length)];
+                    explodeMiniFirework(x, y, color);
+                }
+            }
+
+            // --- Firework Rocket ---
+            class Rocket {
+                constructor(x, targetY, color) {
+                    this.x = x;
+                    this.y = height + 10;
+                    this.targetY = targetY;
+                    this.vx = (Math.random() - 0.5) * 1.4;
+                    this.vy = -(Math.random() * 4.5 + 10.5);
+                    this.color = color;
+                    this.trail = [];
+                    this.exploded = false;
+                }
+
+                update() {
+                    this.trail.push({ x: this.x, y: this.y });
+                    if (this.trail.length > 9) this.trail.shift();
+
+                    this.x += this.vx;
+                    this.y += this.vy;
+                    this.vy += 0.14; // gentle gravity
+
+                    if (this.vy >= -0.8 || this.y <= this.targetY) {
+                        this.exploded = true;
+                        explodeFirework(this.x, this.y, this.color);
+                    }
+                }
+
+                draw() {
+                    if (this.trail.length > 1) {
+                        ctx.beginPath();
+                        ctx.moveTo(this.trail[0].x, this.trail[0].y);
+                        for (let i = 1; i < this.trail.length; i++) {
+                            ctx.lineTo(this.trail[i].x, this.trail[i].y);
+                        }
+                        ctx.strokeStyle = this.color;
+                        ctx.lineWidth = 2;
+                        ctx.globalAlpha = 0.65;
+                        ctx.stroke();
+                    }
+
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, 2.2, 0, Math.PI * 2);
+                    ctx.fillStyle = '#fff8e7';
+                    ctx.globalAlpha = 1;
+                    ctx.fill();
+                }
+            }
+
+            // --- Multi-Ring Willow / Chrysanthemum Spark ---
+            class Spark {
+                constructor(x, y, vx, vy, color, size, decay, gravity) {
+                    this.x = x;
+                    this.y = y;
+                    this.vx = vx;
+                    this.vy = vy;
+                    this.color = color;
+                    this.size = size;
+                    this.alpha = 1;
+                    this.decay = decay;
+                    this.gravity = gravity;
+                    this.history = [];
+                }
+
+                update() {
+                    this.history.push({ x: this.x, y: this.y });
+                    if (this.history.length > 7) this.history.shift();
+
+                    this.vx *= 0.968;
+                    this.vy *= 0.968;
+                    this.vy += this.gravity;
+                    this.x += this.vx;
+                    this.y += this.vy;
+                    this.alpha -= this.decay;
+                }
+
+                draw() {
+                    if (this.alpha <= 0) return;
+
+                    // Glowing trail
+                    if (this.history.length > 1) {
+                        ctx.beginPath();
+                        ctx.moveTo(this.history[0].x, this.history[0].y);
+                        for (let i = 1; i < this.history.length; i++) {
+                            ctx.lineTo(this.history[i].x, this.history[i].y);
+                        }
+                        ctx.strokeStyle = this.color;
+                        ctx.lineWidth = this.size * 0.9;
+                        ctx.lineCap = 'round';
+                        ctx.globalAlpha = Math.max(0, this.alpha * 0.52);
+                        ctx.stroke();
+                    }
+
+                    // Crisp glowing core
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                    ctx.fillStyle = this.color;
+                    ctx.globalAlpha = Math.max(0, this.alpha);
+                    ctx.fill();
+                }
+            }
+
+            // --- Tumbling Metallic Confetti Ribbon ---
+            class ConfettiRibbon {
+                constructor(originX, originY) {
+                    this.x = originX + (Math.random() - 0.5) * 40;
+                    this.y = originY + (Math.random() - 0.5) * 20;
+                    const angle = -Math.PI / 2 + (Math.random() - 0.5) * 1.5;
+                    const speed = Math.random() * 9 + 4.5;
+                    this.vx = Math.cos(angle) * speed;
+                    this.vy = Math.sin(angle) * speed - Math.random() * 2;
+                    this.w = Math.random() * 9 + 5;
+                    this.h = Math.random() * 4.5 + 2.5;
+                    this.color = PALETTE[Math.floor(Math.random() * PALETTE.length)];
+                    this.rotation = Math.random() * Math.PI * 2;
+                    this.rotSpeed = (Math.random() - 0.5) * 0.16;
+                    this.tilt = Math.random() * Math.PI;
+                    this.tiltSpeed = Math.random() * 0.1 + 0.05;
+                    this.alpha = 1;
+                    this.life = 0;
+                    this.maxLife = Math.random() * 95 + 115;
+                    this.swayPhase = Math.random() * Math.PI * 2;
+                }
+
+                update() {
+                    this.life++;
+                    this.vx *= 0.985;
+                    this.vy += 0.14;
+                    this.vy = Math.min(this.vy, 3.6); // terminal velocity for gentle drift
+                    this.x += this.vx + Math.sin(this.life * 0.06 + this.swayPhase) * 0.65;
+                    this.y += this.vy;
+                    this.rotation += this.rotSpeed;
+                    this.tilt += this.tiltSpeed;
+
+                    if (this.life > this.maxLife - 45) {
+                        this.alpha = Math.max(0, (this.maxLife - this.life) / 45);
+                    }
+                }
+
+                draw() {
+                    if (this.alpha <= 0) return;
+                    ctx.save();
+                    ctx.translate(this.x, this.y);
+                    ctx.rotate(this.rotation);
+                    const scaleY = Math.cos(this.tilt);
+                    ctx.scale(1, scaleY);
+                    ctx.fillStyle = this.color;
+                    ctx.globalAlpha = this.alpha;
+                    ctx.fillRect(-this.w / 2, -this.h / 2, this.w, this.h);
+                    ctx.restore();
+                }
+            }
+
+            // --- Explode Firework: Multi-Ring Chrysanthemum + Willow ---
+            function explodeFirework(x, y, baseColor) {
+                const secondaryColor = PALETTE[Math.floor(Math.random() * PALETTE.length)];
+                const isWillow = Math.random() > 0.45;
+
+                // Outer ring
+                const outerCount = isWillow ? 52 : 44;
+                for (let i = 0; i < outerCount; i++) {
+                    const angle = (Math.PI * 2 * i) / outerCount + (Math.random() - 0.5) * 0.08;
+                    const speed = (isWillow ? 4.8 : 6.0) + (Math.random() - 0.5) * 1.6;
+                    const vx = Math.cos(angle) * speed;
+                    const vy = Math.sin(angle) * speed;
+                    const size = Math.random() * 1.6 + 1.2;
+                    const decay = isWillow ? (Math.random() * 0.008 + 0.007) : (Math.random() * 0.012 + 0.01);
+                    const gravity = isWillow ? 0.09 : 0.06;
+                    sparks.push(new Spark(x, y, vx, vy, baseColor, size, decay, gravity));
+                }
+
+                // Inner ring (chrysanthemum core)
+                const innerCount = 24;
+                for (let i = 0; i < innerCount; i++) {
+                    const angle = (Math.PI * 2 * i) / innerCount + (Math.random() - 0.5) * 0.14;
+                    const speed = Math.random() * 2.4 + 1.4;
+                    const vx = Math.cos(angle) * speed;
+                    const vy = Math.sin(angle) * speed;
+                    sparks.push(new Spark(x, y, vx, vy, secondaryColor, 1.4, Math.random() * 0.014 + 0.012, 0.05));
+                }
+            }
+
+            // --- Trigger Full Celebration Wave ---
+            function triggerCelebrationWave() {
+                // Launch 4–5 staggered firework rockets
+                const rocketCount = 4 + (Math.random() > 0.5 ? 1 : 0);
+                for (let i = 0; i < rocketCount; i++) {
+                    setTimeout(() => {
+                        const x = width * (0.14 + Math.random() * 0.72);
+                        const targetY = height * (0.12 + Math.random() * 0.28);
+                        const color = PALETTE[Math.floor(Math.random() * PALETTE.length)];
+                        rockets.push(new Rocket(x, targetY, color));
+                    }, i * 190);
+                }
+
+                // Burst metallic confetti ribbons from button position
+                const rect = celebrateBtn.getBoundingClientRect();
+                const originX = rect.left + rect.width / 2;
+                const originY = rect.top + rect.height / 2;
+                const confettiCount = 55;
+                for (let i = 0; i < confettiCount; i++) {
+                    confetti.push(new ConfettiRibbon(originX, originY));
+                }
+            }
+
+            // --- Spawn Expanding Ripple Ring on Button ---
+            function spawnRipple() {
+                const ring = document.createElement('span');
+                ring.className = 'ripple-ring';
+                rippleHost.appendChild(ring);
+                setTimeout(() => ring.remove(), 780);
+            }
+
+            // --- Wish Cycling ---
+            function showWish(index) {
+                wishStage.classList.remove('wish-in');
+                wishStage.classList.add('wish-out');
+
+                setTimeout(() => {
+                    const wish = wishes[index];
+                    wishCategoryEl.textContent = wish.category;
+                    wishTextEl.textContent = wish.text;
+                    wishStage.classList.remove('wish-out');
+                    wishStage.classList.add('wish-in');
+                }, 320);
+            }
+
+            function advanceWish() {
+                currentWishIndex = (currentWishIndex + 1) % wishes.length;
+                showWish(currentWishIndex);
+            }
+
+            function startWishRotation() {
+                if (wishInterval) return;
+                wishInterval = setInterval(advanceWish, 6500);
+            }
+
+            function resetWishRotation() {
+                if (wishInterval) {
+                    clearInterval(wishInterval);
+                    wishInterval = null;
+                }
+                startWishRotation();
+            }
+
+            // --- Main Button Click Handler ---
+            celebrateBtn.addEventListener('click', () => {
+                spawnRipple();
+
+                // Increment celebration counter with pop animation
+                celebrationCount += 1;
+                counterValueEl.textContent = celebrationCount;
+                counterValueEl.classList.remove('animate-pop');
+                void counterValueEl.offsetWidth;
+                counterValueEl.classList.add('animate-pop');
+
+                if (!hasRevealed) {
+                    hasRevealed = true;
+                    heroHeader.style.display = 'none';
+                    greetingCard.classList.remove('card-hidden');
+                    greetingCard.classList.add('card-visible');
+                    btnLabel.textContent = 'Celebrate Again';
+                    resetDivider.classList.remove('hidden');
+                    resetBtn.classList.remove('hidden');
+                    resetBtn.classList.add('inline-flex');
+                    resizeCanvas();
+                    startWishRotation();
+                } else {
+                    advanceWish();
+                    resetWishRotation();
+                }
+
+                burstButtonFireworks();
+                triggerCelebrationWave();
+            });
+
+            // --- Restart From Beginning Handler ---
+            function resetExperience() {
+                if (wishInterval) {
+                    clearInterval(wishInterval);
+                    wishInterval = null;
+                }
+
+                hasRevealed = false;
+                celebrationCount = 0;
+                currentWishIndex = 0;
+
+                counterValueEl.textContent = '0';
+                btnLabel.textContent = 'Happy New Year 2027!';
+
+                greetingCard.classList.remove('card-visible');
+                greetingCard.classList.add('card-hidden');
+                heroHeader.style.display = '';
+
+                wishCategoryEl.textContent = wishes[0].category;
+                wishTextEl.textContent = wishes[0].text;
+                wishStage.classList.remove('wish-out');
+                wishStage.classList.add('wish-in');
+
+                resetDivider.classList.add('hidden');
+                resetBtn.classList.add('hidden');
+                resetBtn.classList.remove('inline-flex');
+
+                rockets.length = 0;
+                sparks.length = 0;
+                confetti.length = 0;
+
+                resizeCanvas();
+            }
+
+            resetBtn.addEventListener('click', resetExperience);
+
+            // --- Subtle "Next Wish" Button Handler ---
+            nextWishBtn.addEventListener('click', () => {
+                advanceWish();
+                resetWishRotation();
+            });
+
+            // --- Main Animation Loop ---
+            function animate(timestamp = 0) {
+                ctx.globalCompositeOperation = 'source-over';
+                ctx.clearRect(0, 0, width, height);
+
+                // Additive glow for fireworks
+                ctx.globalCompositeOperation = 'lighter';
+
+                for (let i = rockets.length - 1; i >= 0; i--) {
+                    rockets[i].update();
+                    rockets[i].draw();
+                    if (rockets[i].exploded) {
+                        rockets.splice(i, 1);
+                    }
+                }
+
+                for (let i = sparks.length - 1; i >= 0; i--) {
+                    sparks[i].update();
+                    sparks[i].draw();
+                    if (sparks[i].alpha <= 0) {
+                        sparks.splice(i, 1);
+                    }
+                }
+
+                // Normal blending for metallic confetti ribbons
+                ctx.globalCompositeOperation = 'source-over';
+                for (let i = confetti.length - 1; i >= 0; i--) {
+                    confetti[i].update();
+                    confetti[i].draw();
+                    if (confetti[i].alpha <= 0 || confetti[i].y > height + 40) {
+                        confetti.splice(i, 1);
+                    }
+                }
+
+                ctx.globalAlpha = 1;
+
+                // --- Live Miniature Fireworks inside Button ---
+                btnCtx.globalCompositeOperation = 'source-over';
+                btnCtx.clearRect(0, 0, btnWidth, btnHeight);
+                btnCtx.globalCompositeOperation = 'lighter';
+
+                if (timestamp - lastBtnLaunch > nextBtnDelay) {
+                    btnRockets.push(new MiniRocket());
+                    lastBtnLaunch = timestamp;
+                    nextBtnDelay = 650 + Math.random() * 650;
+                }
+
+                for (let i = btnRockets.length - 1; i >= 0; i--) {
+                    btnRockets[i].update();
+                    btnRockets[i].draw();
+                    if (btnRockets[i].exploded) {
+                        btnRockets.splice(i, 1);
+                    }
+                }
+
+                for (let i = btnSparks.length - 1; i >= 0; i--) {
+                    btnSparks[i].update();
+                    btnSparks[i].draw();
+                    if (btnSparks[i].alpha <= 0) {
+                        btnSparks.splice(i, 1);
+                    }
+                }
+
+                btnCtx.globalAlpha = 1;
+                requestAnimationFrame(animate);
+            }
+
+            window.onload = function () {
+                resetExperience();
+                btnRockets.push(new MiniRocket());
+                requestAnimationFrame(animate);
+            };
+        })();
+    </script>
+</body>
+</html>
